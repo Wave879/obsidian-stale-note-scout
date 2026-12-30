@@ -1,0 +1,9 @@
+{
+    "id":  "stale-note-scout",
+    "name":  "Stale Note Scout",
+    "version":  "0.1.0",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find notes not modified in the last 90 days.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false
+}
